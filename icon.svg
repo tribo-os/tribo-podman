@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="pm-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b0764"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="pm-box" x1="24" y1="24" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#pm-bg)" stroke="#6d28d9" stroke-width="2"/>
+  <!-- 3 cubos de containers/pods -->
+  <polygon points="64,22 96,38 64,54 32,38" fill="#c084fc"/>
+  <polygon points="32,38 64,54 64,86 32,70" fill="url(#pm-box)"/>
+  <polygon points="96,38 64,54 64,86 96,70" fill="#7c3aed"/>
+  <!-- Base de pod -->
+  <rect x="24" y="92" width="80" height="12" rx="6" fill="#e9d5ff" opacity="0.9"/>
+  <circle cx="38" cy="98" r="3" fill="#4c1d95"/>
+  <circle cx="52" cy="98" r="3" fill="#4c1d95"/>
+  <circle cx="66" cy="98" r="3" fill="#4c1d95"/>
+</svg>
